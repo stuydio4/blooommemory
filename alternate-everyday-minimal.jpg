@@ -1,0 +1,27 @@
+# Bloom Memory Bouquet Asset Manifest
+
+Selected bouquet files already placed in `assets/bouquets/`.
+
+| Target file | Original generated PNG | Note |
+|---|---|---|
+| `assets/bouquets/bouquet-soft-romance-01.jpg` | `soft_dreamy_romantic_still_life_scene_a_large_b.png` | Soft Romance / full classic blush-peony bouquet |
+| `assets/bouquets/bouquet-soft-romance-02.jpg` | `a_soft_dreamy_romantic_still_life_scene_a_delic.png` | Soft Romance / lighter airy tulip-rose bouquet |
+| `assets/bouquets/bouquet-soft-romance-03.jpg` | `a_dreamy_soft_focus_floral_still_life_scene_a_la.png` | Soft Romance / elegant luxe orchid-peony bouquet |
+| `assets/bouquets/bouquet-soft-romance-04.jpg` | `a_soft_dreamy_romantic_still_life_photograph_of.png` | Soft Romance / minimal cream-white version |
+| `assets/bouquets/bouquet-everyday-tenderness-01.jpg` | `soft_dreamy_romantic_still_life_scene_a_close_u.png` | Everyday Tenderness / pale tulips daisies eucalyptus |
+| `assets/bouquets/bouquet-everyday-tenderness-02.jpg` | `a_dreamy_soft_focus_still_life_scene_a_romantic.png` | Everyday Tenderness / white tulips quiet gift |
+| `assets/bouquets/bouquet-everyday-tenderness-03.jpg` | `a_soft_dreamy_floral_still_life_scene_a_delicate.png` | Everyday Tenderness / simplest morning tulip-daisy bouquet |
+| `assets/bouquets/bouquet-everyday-tenderness-04.jpg` | `a_soft_dreamy_pastel_floral_still_life_scene_wit.png` | Everyday Tenderness / small personal gift bouquet |
+| `assets/bouquets/bouquet-bright-mood-01.jpg` | `a_dreamy_softly_lit_floral_still_life_photographe.png` | Bright Mood / warm yellow-peach soft mood |
+| `assets/bouquets/bouquet-bright-mood-02.jpg` | `a_soft_warm_dreamy_floral_still_life_scene_a_be.png` | Bright Mood / peach celebration bouquet |
+| `assets/bouquets/bouquet-bright-mood-03.jpg` | `a_dreamy_soft_focus_still_life_photograph_of_a_bo.png` | Bright Mood / yellow-white calm happiness |
+| `assets/bouquets/bouquet-bright-mood-04.jpg` | `a_dreamy_soft_focus_floral_still_life_photographi.png` | Bright Mood / most colorful warm editorial bouquet |
+| `assets/bouquets/bouquet-wild-garden-01.jpg` | `a_softly_lit_dreamy_floral_still_life_scene_a_la.png` | Wild Garden / pink cosmos lavender wildflower bouquet |
+| `assets/bouquets/bouquet-wild-garden-02.jpg` | `a_dreamy_soft_focus_pastel_toned_floral_still_li.png` | Wild Garden / pale lavender white sage bouquet |
+| `assets/bouquets/bouquet-wild-garden-03.jpg` | `a_dreamy_softly_lit_romantic_floral_still_life_i.png` | Wild Garden / warm peach summer garden bouquet |
+| `assets/bouquets/bouquet-wild-garden-04.jpg` | `a_soft_dreamy_romantic_close_up_scene_a_large_w.png` | Wild Garden / most untamed artistic wild bouquet |
+| `assets/bouquets/_alternates/alternate-soft-romance-closeup.jpg` | `a_soft_dreamy_romantic_close_up_of_a_flower_bouq.png` | Close-up bouquet card option, not full bouquet |
+| `assets/bouquets/_alternates/alternate-first-romance-hand.jpg` | `soft_dreamy_still_life_portrait_style_photo_of.png` | First romantic bouquet still life with hand |
+| `assets/bouquets/_alternates/alternate-everyday-minimal.jpg` | `a_soft_dreamy_pastel_toned_floral_photograph_wit.png` | Everyday minimal cream tulips/carnations |
+| `assets/bouquets/_alternates/alternate-everyday-sunny.jpg` | `a_soft_dreamy_floral_still_life_scene_a_bouquet.png` | Everyday sunny chamomile/yellow mood |
+| `assets/bouquets/_alternates/alternate-everyday-lavender.jpg` | `soft_dreamy_floral_still_life_photograph_overall.png` | Everyday pale lavender/white/sage |

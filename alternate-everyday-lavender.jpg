@@ -1,0 +1,128 @@
+[
+  {
+    "target": "assets/bouquets/bouquet-soft-romance-01.jpg",
+    "source_png": "soft_dreamy_romantic_still_life_scene_a_large_b.png",
+    "note": "Soft Romance / full classic blush-peony bouquet",
+    "selected_for_ready_bouquets": true
+  },
+  {
+    "target": "assets/bouquets/bouquet-soft-romance-02.jpg",
+    "source_png": "a_soft_dreamy_romantic_still_life_scene_a_delic.png",
+    "note": "Soft Romance / lighter airy tulip-rose bouquet",
+    "selected_for_ready_bouquets": true
+  },
+  {
+    "target": "assets/bouquets/bouquet-soft-romance-03.jpg",
+    "source_png": "a_dreamy_soft_focus_floral_still_life_scene_a_la.png",
+    "note": "Soft Romance / elegant luxe orchid-peony bouquet",
+    "selected_for_ready_bouquets": true
+  },
+  {
+    "target": "assets/bouquets/bouquet-soft-romance-04.jpg",
+    "source_png": "a_soft_dreamy_romantic_still_life_photograph_of.png",
+    "note": "Soft Romance / minimal cream-white version",
+    "selected_for_ready_bouquets": true
+  },
+  {
+    "target": "assets/bouquets/bouquet-everyday-tenderness-01.jpg",
+    "source_png": "soft_dreamy_romantic_still_life_scene_a_close_u.png",
+    "note": "Everyday Tenderness / pale tulips daisies eucalyptus",
+    "selected_for_ready_bouquets": true
+  },
+  {
+    "target": "assets/bouquets/bouquet-everyday-tenderness-02.jpg",
+    "source_png": "a_dreamy_soft_focus_still_life_scene_a_romantic.png",
+    "note": "Everyday Tenderness / white tulips quiet gift",
+    "selected_for_ready_bouquets": true
+  },
+  {
+    "target": "assets/bouquets/bouquet-everyday-tenderness-03.jpg",
+    "source_png": "a_soft_dreamy_floral_still_life_scene_a_delicate.png",
+    "note": "Everyday Tenderness / simplest morning tulip-daisy bouquet",
+    "selected_for_ready_bouquets": true
+  },
+  {
+    "target": "assets/bouquets/bouquet-everyday-tenderness-04.jpg",
+    "source_png": "a_soft_dreamy_pastel_floral_still_life_scene_wit.png",
+    "note": "Everyday Tenderness / small personal gift bouquet",
+    "selected_for_ready_bouquets": true
+  },
+  {
+    "target": "assets/bouquets/bouquet-bright-mood-01.jpg",
+    "source_png": "a_dreamy_softly_lit_floral_still_life_photographe.png",
+    "note": "Bright Mood / warm yellow-peach soft mood",
+    "selected_for_ready_bouquets": true
+  },
+  {
+    "target": "assets/bouquets/bouquet-bright-mood-02.jpg",
+    "source_png": "a_soft_warm_dreamy_floral_still_life_scene_a_be.png",
+    "note": "Bright Mood / peach celebration bouquet",
+    "selected_for_ready_bouquets": true
+  },
+  {
+    "target": "assets/bouquets/bouquet-bright-mood-03.jpg",
+    "source_png": "a_dreamy_soft_focus_still_life_photograph_of_a_bo.png",
+    "note": "Bright Mood / yellow-white calm happiness",
+    "selected_for_ready_bouquets": true
+  },
+  {
+    "target": "assets/bouquets/bouquet-bright-mood-04.jpg",
+    "source_png": "a_dreamy_soft_focus_floral_still_life_photographi.png",
+    "note": "Bright Mood / most colorful warm editorial bouquet",
+    "selected_for_ready_bouquets": true
+  },
+  {
+    "target": "assets/bouquets/bouquet-wild-garden-01.jpg",
+    "source_png": "a_softly_lit_dreamy_floral_still_life_scene_a_la.png",
+    "note": "Wild Garden / pink cosmos lavender wildflower bouquet",
+    "selected_for_ready_bouquets": true
+  },
+  {
+    "target": "assets/bouquets/bouquet-wild-garden-02.jpg",
+    "source_png": "a_dreamy_soft_focus_pastel_toned_floral_still_li.png",
+    "note": "Wild Garden / pale lavender white sage bouquet",
+    "selected_for_ready_bouquets": true
+  },
+  {
+    "target": "assets/bouquets/bouquet-wild-garden-03.jpg",
+    "source_png": "a_dreamy_softly_lit_romantic_floral_still_life_i.png",
+    "note": "Wild Garden / warm peach summer garden bouquet",
+    "selected_for_ready_bouquets": true
+  },
+  {
+    "target": "assets/bouquets/bouquet-wild-garden-04.jpg",
+    "source_png": "a_soft_dreamy_romantic_close_up_scene_a_large_w.png",
+    "note": "Wild Garden / most untamed artistic wild bouquet",
+    "selected_for_ready_bouquets": true
+  },
+  {
+    "target": "assets/bouquets/_alternates/alternate-soft-romance-closeup.jpg",
+    "source_png": "a_soft_dreamy_romantic_close_up_of_a_flower_bouq.png",
+    "note": "Close-up bouquet card option, not full bouquet",
+    "selected_for_ready_bouquets": false
+  },
+  {
+    "target": "assets/bouquets/_alternates/alternate-first-romance-hand.jpg",
+    "source_png": "soft_dreamy_still_life_portrait_style_photo_of.png",
+    "note": "First romantic bouquet still life with hand",
+    "selected_for_ready_bouquets": false
+  },
+  {
+    "target": "assets/bouquets/_alternates/alternate-everyday-minimal.jpg",
+    "source_png": "a_soft_dreamy_pastel_toned_floral_photograph_wit.png",
+    "note": "Everyday minimal cream tulips/carnations",
+    "selected_for_ready_bouquets": false
+  },
+  {
+    "target": "assets/bouquets/_alternates/alternate-everyday-sunny.jpg",
+    "source_png": "a_soft_dreamy_floral_still_life_scene_a_bouquet.png",
+    "note": "Everyday sunny chamomile/yellow mood",
+    "selected_for_ready_bouquets": false
+  },
+  {
+    "target": "assets/bouquets/_alternates/alternate-everyday-lavender.jpg",
+    "source_png": "soft_dreamy_floral_still_life_photograph_overall.png",
+    "note": "Everyday pale lavender/white/sage",
+    "selected_for_ready_bouquets": false
+  }
+]
